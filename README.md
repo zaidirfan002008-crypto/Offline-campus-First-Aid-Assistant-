@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3d34f821-a5ce-419f-a7dc-5d2b804f900c" />
 # Offline-campus-First-Aid-Assistant-
 # 🏥 Offline Campus First-Aid Assistant (GNIOT First Aid)
 
